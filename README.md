@@ -6,10 +6,6 @@ The **HR Analytics Dashboard** is an interactive data visualization project deve
 
 The dashboard provides HR-related insights through key performance indicators (KPIs) and interactive visualisations, helping understand employee attrition patterns and workforce trends across different departments, gender groups, age categories, and educational backgrounds.
 
-## Dashboard Preview
-
-![HR Analytics Dashboard](Images/HR Analytics Dashboard Image.jpeg)
-
 ## Key Performance Indicators (KPIs)
 
 The dashboard highlights five important HR metrics:
